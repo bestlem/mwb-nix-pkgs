@@ -1,0 +1,12 @@
+#+TITLE:  Nix packages
+#+AUTHOR: Mark Bestley
+#+DATE:   27 May 2026
+#+PROPERTY:header-args :tangle  no
+#+STARTUP: content
+
+# SPDX-FileCopyrightText: (C) 2026 Mark Bestley
+# SPDX-License-Identifier: CC0-1.0
+
+These are packages that are build from source elsewhere and are not in nixpkgs or else I need to edit the nixpkgs setup.
+
+This is copied from [[https://github.com/reckenrode/nix-packages][reckenrode]] as the only framework that gives the exact nixpkgs API - flakelight does but file has to be named default.nix.
