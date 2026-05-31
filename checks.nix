@@ -31,15 +31,15 @@
 
       # ========== nix ==========
       commitizen.enable = true;
-      # editorconfig-checker.enable = true;
-      eclint.enable = true; # github is archived but there are two eclints
+      editorconfig-checker.enable = true;
+      # eclint.enable = true; # github is archived but there are two eclints
       nixfmt.enable = true;
       statix.enable = true;
       deadnix = {
         enable = true;
-        # settings = {
-        #   noLambdaArg = true;
-        # };
+        settings = {
+          noLambdaArg = true;
+        };
       };
 
       # ========== shellscripts ==========
