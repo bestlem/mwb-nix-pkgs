@@ -30,7 +30,7 @@
       };
 
       # ========== nix ==========
-      # commitizen.enable = true;
+      commitizen.enable = true;
       # editorconfig-checker.enable = true;
       eclint.enable = true; # github is archived but there are two eclints
       nixfmt.enable = true;
