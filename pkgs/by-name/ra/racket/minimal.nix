@@ -74,6 +74,7 @@ stdenv.mkDerivation (finalAttrs: {
     "--disable-strip"
     # "use Unix style (e.g., use Gtk) for Mac OS", which eliminates many problems
     # "--enable-xonx"
+    "--enable-macprefix"
   ];
 
   # The upstream script builds static libraries by default.
