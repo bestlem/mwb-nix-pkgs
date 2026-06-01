@@ -61,10 +61,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1778672786,
-        "narHash": "sha256-Tf7q8/0aIwg4Btd/GUMNHXDTqlrWTr5o/vZ8euFUAQY=",
-        "path": "/nix/store/97dv672if5hmdlnwahnpb5i1d7dabi4y-source",
-        "rev": "eef00dfd8a712b34af845f9350bac681b1228bd1",
+        "lastModified": 1780030872,
+        "narHash": "sha256-j1JL8PtaAVdH84cV+Scicmrck1tX0CM60F31md5C/MM=",
+        "path": "/nix/store/g9hrrmckp32hmz0kzm0clmphg8fc354a-source",
+        "rev": "e9a7635a57597d9754eccebdfc7045e6c8600e6b",
         "type": "path"
       },
       "original": {

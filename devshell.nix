@@ -13,6 +13,7 @@
     nativeBuildInputs = builtins.attrValues {
       inherit (pkgs)
         nix
+        nix-update
         git
         just
         pre-commit
